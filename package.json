@@ -1,0 +1,7 @@
+{
+  "name": "gmv-extractor",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "start": "node extractor-server.js" },
+  "engines": { "node": ">=18" }
+}
